@@ -1,0 +1,19 @@
+{
+  "name": "ALPER RUSSIAN",
+  "short_name": "ALPER DİL",
+  "description": "Çevrimdışı çalışan Rusça ve Türkçe öğrenme uygulaması · Офлайн-приложение для изучения русского и турецкого",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1724",
+  "theme_color": "#0f1724",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
