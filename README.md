@@ -74,7 +74,9 @@ Profil → Ses → "Sesi dene" ile kontrol edilir. Ses yoksa uygulama yine çal�
 
 ## GitHub Pages (şimdilik)
 
-Site hazır olana kadar uygulama GitHub Pages'te yayınlanır: depo **alper-dil**, adres `https://KULLANICIADI.github.io/alper-dil/`.
+Site hazır olana kadar uygulama GitHub Pages'te yayınlanır:
+- Uygulama: **https://akgulalper2-debug.github.io/alper-dil/**
+- Depo: https://github.com/akgulalper2-debug/alper-dil
 Depo kök klasörü doğrudan uygulamadır (index.html kökte). Güncelleme: sürümü artır → değişiklikleri GitHub'a gönder (`git push`) → 1–2 dakika içinde yeni sürüm yayında.
 Depo herkese açıktır; içinde yalnız kod ve ders içeriği var. Kişisel ilerleme hiçbir zaman depoya veya sunucuya gitmez.
 
